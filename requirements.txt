@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-groq
+python-dotenv
+reportlab
+pillow
+matplotlib
+seaborn
+pandas
